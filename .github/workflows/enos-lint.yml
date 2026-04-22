@@ -43,7 +43,7 @@ jobs:
           cache: false # save cache space for vault builds: https://github.com/hashicorp/vault/pull/21764
           go-version-file: .go-version
       - uses: ./.github/actions/install-external-tools
-      - uses: hashicorp/setup-terraform@v3
+      - uses: hashicorp/setup-terraform@v4
         with:
           terraform_wrapper: false
       - uses: hashicorp/action-setup-enos@v1
