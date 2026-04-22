@@ -1,0 +1,5 @@
+2026-03-18T09:08:49.244+0800 [INFO]  proxy environment: http_proxy=http://127.0.0.1:7890 https_proxy=http://127.0.0.1:7890 no_proxy=""
+2026-03-18T09:08:49.244+0800 [INFO]  incrementing seal generation: generation=1
+2026-03-18T09:08:49.244+0800 [WARN]  no `api_addr` value specified in config or in VAULT_API_ADDR; falling back to detection if possible, but this value should be manually set
+2026-03-18T09:08:49.244+0800 [INFO]  core: Initializing version history cache for core
+2026-03-18T09:08:49.244+0800 [INFO]  events: Starting event system

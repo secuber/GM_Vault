@@ -1,0 +1,15 @@
+# unconventional js
+/blueprints/*/files/
+
+# compiled output
+/dist/
+/vault-reporting/
+/api-client/
+
+# misc
+/coverage/
+!.*
+.*/
+
+# ember-try
+/.node_modules.ember-try/

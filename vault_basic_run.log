@@ -1,0 +1,37 @@
+==> Vault server configuration:
+
+Administrative Namespace: 
+             Api Address: http://0.0.0.0:8200
+                     Cgo: enabled
+         Cluster Address: https://0.0.0.0:8201
+   Environment Variables: ALLUSERSPROFILE, ANDROID_SDK_HOME, APPCODE_VM_OPTIONS, APPDATA, CHROME_CRASHPAD_PIPE_NAME, CLION_VM_OPTIONS, COLORTERM, COMPUTERNAME, ComSpec, CommonProgramFiles, CommonProgramFiles(x86), CommonProgramW6432, DATAGRIP_VM_OPTIONS, DATASPELL_VM_OPTIONS, DEVECOSTUDIO_VM_OPTIONS, DriverData, EFC_9888, FPS_BROWSER_APP_PROFILE_STRING, FPS_BROWSER_USER_PROFILE_STRING, GATEWAY_VM_OPTIONS, GIT_ASKPASS, GIT_PAGER, GK_GL_ADDR, GK_GL_PATH, GOLAND_VM_OPTIONS, GOPATH, GOROOT, GOTOOLCHAIN, GYP_MSVS_VERSION, GoLand, HOMEDRIVE, HOMEPATH, HTTPS_PROXY, HTTP_PROXY, IDEA_VM_OPTIONS, IntelliJ IDEA, JETBRAINSCLIENT_VM_OPTIONS, JETBRAINS_CLIENT_VM_OPTIONS, LANG, LOCALAPPDATA, LOGONSERVER, MAVEN_HOME, NUMBER_OF_PROCESSORS, NVM_HOME, NVM_SYMLINK, OS, OneDrive, PATHEXT, PHPSTORM_VM_OPTIONS, PROCESSOR_ARCHITECTURE, PROCESSOR_IDENTIFIER, PROCESSOR_LEVEL, PROCESSOR_REVISION, PSModulePath, PUBLIC, PYCHARM_VM_OPTIONS, PYTHONSTARTUP, PYTHON_BASIC_REPL, Path, ProgramData, ProgramFiles, ProgramFiles(x86), ProgramW6432, PyCharm Community Edition, RIDER_VM_OPTIONS, RUBYMINE_VM_OPTIONS, SESSIONNAME, STUDIO_VM_OPTIONS, SystemDrive, SystemRoot, TEMP, TERM_PROGRAM, TERM_PROGRAM_VERSION, TMP, USERDOMAIN, USERDOMAIN_ROAMINGPROFILE, USERNAME, USERPROFILE, VAULT_ADDR, VAULT_CACERT, VAULT_SKIP_VERIFY, VS140COMNTOOLS, VSCODE_GIT_ASKPASS_EXTRA_ARGS, VSCODE_GIT_ASKPASS_MAIN, VSCODE_GIT_ASKPASS_NODE, VSCODE_GIT_IPC_HANDLE, VSCODE_INJECTION, VSCODE_PYTHON_AUTOACTIVATE_GUARD, WEBIDE_VM_OPTIONS, WEBSTORM_VM_OPTIONS, ZES_ENABLE_SYSMAN, windir
+              Go Version: go1.24.4
+              Listener 1: tcp (addr: "0.0.0.0:8200", cluster address: "0.0.0.0:8201", disable_request_limiter: "false", max_request_duration: "1m30s", max_request_size: "33554432", tls: "disabled")
+               Log Level: 
+                   Mlock: supported: false, enabled: false
+           Recovery Mode: false
+                 Storage: inmem
+                 Version: Vault v1.20.2, built 2025-03-18T01:09:55Z
+
+==> Vault server started! Log data will stream in below:
+
+WARNING! dev mode is enabled! In this mode, Vault runs entirely in-memory
+and starts unsealed with a single unseal key. The root token is already
+authenticated to the CLI, so you can immediately begin using Vault.
+
+You may need to set the following environment variables:
+
+PowerShell:
+    $env:VAULT_ADDR="http://0.0.0.0:8200"
+cmd.exe:
+    set VAULT_ADDR=http://0.0.0.0:8200
+
+The unseal key and root token are displayed below in case you want to
+seal/unseal the Vault or re-authenticate.
+
+Unseal Key: Oksk6BznjhKdcMuFNqZejMOvZMVUoDf/TfdlZZtjFI4=
+Root Token: root
+
+Development mode should NOT be used in production installations!
+
+==> Vault shutdown triggered

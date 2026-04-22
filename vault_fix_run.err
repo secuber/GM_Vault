@@ -1,0 +1,48 @@
+2026-03-18T09:08:02.227+0800 [INFO]  proxy environment: http_proxy=http://127.0.0.1:7890 https_proxy=http://127.0.0.1:7890 no_proxy=""
+2026-03-18T09:08:02.227+0800 [INFO]  incrementing seal generation: generation=1
+2026-03-18T09:08:02.228+0800 [WARN]  no `api_addr` value specified in config or in VAULT_API_ADDR; falling back to detection if possible, but this value should be manually set
+2026-03-18T09:08:02.228+0800 [INFO]  core: Initializing version history cache for core
+2026-03-18T09:08:02.228+0800 [INFO]  events: Starting event system
+2026-03-18T09:08:02.268+0800 [INFO]  core: security barrier not initialized
+2026-03-18T09:08:02.269+0800 [INFO]  core: security barrier initialized: stored=1 shares=1 threshold=1
+2026-03-18T09:08:02.269+0800 [INFO]  core: post-unseal setup starting
+2026-03-18T09:08:02.276+0800 [INFO]  core: loaded wrapping token key
+2026-03-18T09:08:02.276+0800 [INFO]  core: successfully setup plugin runtime catalog
+2026-03-18T09:08:02.277+0800 [INFO]  core: successfully setup plugin catalog: plugin-directory=""
+2026-03-18T09:08:02.277+0800 [INFO]  core: no mounts; adding default mount table
+2026-03-18T09:08:02.279+0800 [INFO]  core: successfully mounted: type=cubbyhole version="v1.20.2+builtin.vault" path=cubbyhole/ namespace="ID: root. Path: "
+2026-03-18T09:08:02.280+0800 [INFO]  core: successfully mounted: type=system version="v1.20.2+builtin.vault" path=sys/ namespace="ID: root. Path: "
+2026-03-18T09:08:02.281+0800 [INFO]  core: successfully mounted: type=identity version="v1.20.2+builtin.vault" path=identity/ namespace="ID: root. Path: "
+2026-03-18T09:08:02.281+0800 [INFO]  core: successfully mounted: type=token version="v1.20.2+builtin.vault" path=token/ namespace="ID: root. Path: "
+2026-03-18T09:08:02.283+0800 [INFO]  rollback: Starting the rollback manager with 256 workers
+2026-03-18T09:08:02.283+0800 [INFO]  rollback: starting rollback manager
+2026-03-18T09:08:02.283+0800 [INFO]  core: restoring leases
+2026-03-18T09:08:02.284+0800 [INFO]  expiration: lease restore complete
+2026-03-18T09:08:02.284+0800 [INFO]  identity: entities restored
+2026-03-18T09:08:02.284+0800 [INFO]  identity: groups restored
+2026-03-18T09:08:02.284+0800 [INFO]  core: Recorded vault version: vault version=1.20.2 upgrade time="2026-03-18 01:08:02.2844959 +0000 UTC" build date=2025-03-18T01:08:02Z
+2026-03-18T09:08:02.285+0800 [INFO]  core: post-unseal setup complete
+2026-03-18T09:08:02.285+0800 [INFO]  core: root token generated
+2026-03-18T09:08:02.285+0800 [INFO]  core: pre-seal teardown starting
+2026-03-18T09:08:02.285+0800 [INFO]  rollback: stopping rollback manager
+2026-03-18T09:08:02.285+0800 [INFO]  core: pre-seal teardown complete
+2026-03-18T09:08:02.285+0800 [INFO]  core.cluster-listener.tcp: starting listener: listener_address=0.0.0.0:8201
+2026-03-18T09:08:02.287+0800 [INFO]  core.cluster-listener: serving cluster requests: cluster_listen_address=[::]:8201
+2026-03-18T09:08:02.287+0800 [INFO]  core: post-unseal setup starting
+2026-03-18T09:08:02.287+0800 [INFO]  core: loaded wrapping token key
+2026-03-18T09:08:02.287+0800 [INFO]  core: successfully setup plugin runtime catalog
+2026-03-18T09:08:02.287+0800 [INFO]  core: successfully setup plugin catalog: plugin-directory=""
+2026-03-18T09:08:02.288+0800 [INFO]  core: successfully mounted: type=system version="v1.20.2+builtin.vault" path=sys/ namespace="ID: root. Path: "
+2026-03-18T09:08:02.289+0800 [INFO]  core: successfully mounted: type=identity version="v1.20.2+builtin.vault" path=identity/ namespace="ID: root. Path: "
+2026-03-18T09:08:02.289+0800 [INFO]  core: successfully mounted: type=cubbyhole version="v1.20.2+builtin.vault" path=cubbyhole/ namespace="ID: root. Path: "
+2026-03-18T09:08:02.289+0800 [INFO]  core: successfully mounted: type=token version="v1.20.2+builtin.vault" path=token/ namespace="ID: root. Path: "
+2026-03-18T09:08:02.289+0800 [INFO]  rollback: Starting the rollback manager with 256 workers
+2026-03-18T09:08:02.289+0800 [INFO]  rollback: starting rollback manager
+2026-03-18T09:08:02.290+0800 [INFO]  core: restoring leases
+2026-03-18T09:08:02.290+0800 [INFO]  expiration: lease restore complete
+2026-03-18T09:08:02.290+0800 [INFO]  identity: entities restored
+2026-03-18T09:08:02.290+0800 [INFO]  identity: groups restored
+2026-03-18T09:08:02.290+0800 [INFO]  core: post-unseal setup complete
+2026-03-18T09:08:02.290+0800 [INFO]  core: vault is unsealed
+2026-03-18T09:08:02.292+0800 [INFO]  expiration: revoked lease: lease_id=auth/token/root/h4e70a3ae4db13f2d73200d9b896c39debe1927cd022643c43f5eb146f4a90575
+2026-03-18T09:08:02.297+0800 [INFO]  core: successful mount: namespace="" path=secret/ type=kv version="v0.24.0+builtin"

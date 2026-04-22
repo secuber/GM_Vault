@@ -1,0 +1,50 @@
+2026-03-18T08:36:49.479+0800 [INFO]  proxy environment: http_proxy=http://127.0.0.1:7890 https_proxy=http://127.0.0.1:7890 no_proxy=""
+2026-03-18T08:36:49.479+0800 [INFO]  incrementing seal generation: generation=1
+2026-03-18T08:36:49.479+0800 [WARN]  no `api_addr` value specified in config or in VAULT_API_ADDR; falling back to detection if possible, but this value should be manually set
+2026-03-18T08:36:49.480+0800 [INFO]  core: Initializing version history cache for core
+2026-03-18T08:36:49.480+0800 [INFO]  events: Starting event system
+2026-03-18T08:36:54.273+0800 [INFO]  core: security barrier not initialized
+2026-03-18T08:36:54.275+0800 [INFO]  core: seal configuration missing, not initialized
+2026-03-18T08:36:54.276+0800 [INFO]  core: security barrier not initialized
+2026-03-18T08:36:54.282+0800 [INFO]  core: security barrier initialized: stored=1 shares=1 threshold=1
+2026-03-18T08:36:54.289+0800 [INFO]  core: post-unseal setup starting
+2026-03-18T08:36:54.303+0800 [INFO]  core: loaded wrapping token key
+2026-03-18T08:36:54.303+0800 [INFO]  core: successfully setup plugin runtime catalog
+2026-03-18T08:36:54.303+0800 [INFO]  core: successfully setup plugin catalog: plugin-directory=""
+2026-03-18T08:36:54.304+0800 [INFO]  core: no mounts; adding default mount table
+2026-03-18T08:36:54.313+0800 [INFO]  core: successfully mounted: type=cubbyhole version="v1.20.2+builtin.vault" path=cubbyhole/ namespace="ID: root. Path: "
+2026-03-18T08:36:54.315+0800 [INFO]  core: successfully mounted: type=system version="v1.20.2+builtin.vault" path=sys/ namespace="ID: root. Path: "
+2026-03-18T08:36:54.316+0800 [INFO]  core: successfully mounted: type=identity version="v1.20.2+builtin.vault" path=identity/ namespace="ID: root. Path: "
+2026-03-18T08:36:54.326+0800 [INFO]  core: successfully mounted: type=token version="v1.20.2+builtin.vault" path=token/ namespace="ID: root. Path: "
+2026-03-18T08:36:54.328+0800 [INFO]  rollback: Starting the rollback manager with 256 workers
+2026-03-18T08:36:54.328+0800 [INFO]  rollback: starting rollback manager
+2026-03-18T08:36:54.328+0800 [INFO]  core: restoring leases
+2026-03-18T08:36:54.329+0800 [INFO]  expiration: lease restore complete
+2026-03-18T08:36:54.332+0800 [INFO]  identity: entities restored
+2026-03-18T08:36:54.332+0800 [INFO]  identity: groups restored
+2026-03-18T08:36:54.333+0800 [INFO]  core: usage gauge collection is disabled
+2026-03-18T08:36:54.334+0800 [INFO]  core: Recorded vault version: vault version=1.20.2 upgrade time="2026-03-18 00:36:54.3330738 +0000 UTC" build date=2025-03-18T00:36:49Z
+2026-03-18T08:36:54.339+0800 [INFO]  core: post-unseal setup complete
+2026-03-18T08:36:54.343+0800 [INFO]  core: root token generated
+2026-03-18T08:36:54.343+0800 [INFO]  core: pre-seal teardown starting
+2026-03-18T08:36:54.344+0800 [INFO]  rollback: stopping rollback manager
+2026-03-18T08:36:54.344+0800 [INFO]  core: pre-seal teardown complete
+2026-03-18T08:37:05.997+0800 [INFO]  core.cluster-listener.tcp: starting listener: listener_address=0.0.0.0:8201
+2026-03-18T08:37:05.998+0800 [INFO]  core.cluster-listener: serving cluster requests: cluster_listen_address=[::]:8201
+2026-03-18T08:37:05.999+0800 [INFO]  core: post-unseal setup starting
+2026-03-18T08:37:06.000+0800 [INFO]  core: loaded wrapping token key
+2026-03-18T08:37:06.000+0800 [INFO]  core: successfully setup plugin runtime catalog
+2026-03-18T08:37:06.001+0800 [INFO]  core: successfully setup plugin catalog: plugin-directory=""
+2026-03-18T08:37:06.002+0800 [INFO]  core: successfully mounted: type=system version="v1.20.2+builtin.vault" path=sys/ namespace="ID: root. Path: "
+2026-03-18T08:37:06.002+0800 [INFO]  core: successfully mounted: type=identity version="v1.20.2+builtin.vault" path=identity/ namespace="ID: root. Path: "
+2026-03-18T08:37:06.002+0800 [INFO]  core: successfully mounted: type=cubbyhole version="v1.20.2+builtin.vault" path=cubbyhole/ namespace="ID: root. Path: "
+2026-03-18T08:37:06.005+0800 [INFO]  core: successfully mounted: type=token version="v1.20.2+builtin.vault" path=token/ namespace="ID: root. Path: "
+2026-03-18T08:37:06.005+0800 [INFO]  rollback: Starting the rollback manager with 256 workers
+2026-03-18T08:37:06.005+0800 [INFO]  rollback: starting rollback manager
+2026-03-18T08:37:06.006+0800 [INFO]  core: restoring leases
+2026-03-18T08:37:06.006+0800 [INFO]  expiration: lease restore complete
+2026-03-18T08:37:06.006+0800 [INFO]  identity: entities restored
+2026-03-18T08:37:06.006+0800 [INFO]  identity: groups restored
+2026-03-18T08:37:06.007+0800 [INFO]  core: usage gauge collection is disabled
+2026-03-18T08:37:06.007+0800 [INFO]  core: post-unseal setup complete
+2026-03-18T08:37:06.007+0800 [INFO]  core: vault is unsealed
